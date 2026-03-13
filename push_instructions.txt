@@ -1,0 +1,16 @@
+GitHub push instructions for hwkxhh
+
+1) Make sure repo exists at:
+   https://github.com/hwkxhh/ai-mini-text-summarizer
+
+2) Then run these commands in terminal/PowerShell:
+
+cd C:\Users\bisha\.openclaw\workspace\projects\2025-03-ai-mini-1-text-summarizer
+
+git init
+git add .
+git commit -m "2025-03-13: feat: initial text summarizer mini project"
+
+git branch -M main
+git remote add origin https://github.com/hwkxhh/ai-mini-text-summarizer.git
+git push -u origin main
